@@ -1,0 +1,63 @@
+{
+  "name": "@beatapi/n8n-nodes-qwen-image-3-5",
+  "description": "Qwen-Image-3.5 API planning in n8n with offline checks and opt-in paid 2.1 tasks",
+  "version": "0.1.0",
+  "author": "BeatAPI",
+  "license": "MIT",
+  "keywords": [
+    "qwen-image-3-5",
+    "qwen-image",
+    "qwen",
+    "alibaba",
+    "beatapi",
+    "image-editing",
+    "image-generation",
+    "text-to-image",
+    "image-to-image",
+    "multi-image",
+    "transparent-png",
+    "prompt-engineering",
+    "offline-tools",
+    "migration",
+    "n8n",
+    "n8n-nodes",
+    "n8n-community-node-package",
+    "javascript",
+    "workflow-automation",
+    "json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeatAPI/n8n-nodes-qwen-image-3-5.git"
+  },
+  "homepage": "https://beatapi.io/qwen-image-2-1-api",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "nodes": [
+      "nodes/Qwen35Brief.node.js"
+    ],
+    "credentials": [
+      "credentials/BeatApiImage21Api.credentials.js"
+    ]
+  },
+  "files": [
+    "nodes/Qwen35Brief.node.js",
+    "nodes/plan.js",
+    "nodes/brief.svg",
+    "assets/cover.svg",
+    "nodes/live.js",
+    "credentials/BeatApiImage21Api.credentials.js"
+  ],
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
