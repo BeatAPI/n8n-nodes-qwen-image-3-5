@@ -18,7 +18,8 @@ Paste this into **Brief** and execute the node.
 
 ```json
 {
-  "prompt": "Cut out the mug.",
+  "prompt":
+    "Cut out the mug.",
   "references": ["mug.png"],
   "keep": ["logo"],
   "edits": [
